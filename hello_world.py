@@ -1,1 +1,1 @@
-print("Git is awesome and benificent. Glory to the great GIT party!")
+print("Glory to the great GIT party! Hello World!")
